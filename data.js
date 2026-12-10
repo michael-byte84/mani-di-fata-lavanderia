@@ -5,9 +5,9 @@ const siteData = {
     
     news: [
         {
-            data: "13 giugno 2026",
+            data: "10 dicembre 2026",
             titolo: "Donazione capi usati 2026",
-            testo: "Per tutto il 2026, la raccolta di abiti usati avverrà dalle 08:00 alle 13:00, dal lunedì al sabato."
+            testo: "Si informa che per tutto il 2026 la raccolta di abiti usati sarà attiva dal lunedì al sabato, nella fascia oraria 08:00–13:00. Il servizio osserverà una pausa per l'intero mese di dicembre, con ripresa prevista per lunedì 11 gennaio 2027."
         },
         {
             data: "1 settembre 2026",
